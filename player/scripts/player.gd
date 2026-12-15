@@ -12,9 +12,9 @@ class_name Player extends CharacterBody2D
 #endregion
 
 #region ///  export variables
-@export var move_speed : float = 150
-@export var jump_velocity : float = 400
-@export var max_fall_velocity : float = 600
+@export var move_speed : float = 225
+@export var jump_velocity : float = 600
+@export var max_fall_velocity : float = 900
 #endregion
 
 #region /// state Machine Variables
@@ -27,14 +27,16 @@ var previous_state : PlayerState :
 
 #region /// Standard Variables
 var direction : Vector2 = Vector2.ZERO
-var gravity : float = 980
+var gravity : float = 1470
 var gravity_multiplier : float = 1.0
-@export var idle: Node
-@export var run: Node
 #endregion
 
 func _ready() -> void:
+	if get_tree().get_first_node_in_group("Player") != self :
+		self.queue_free()
+		return
 	intialize_states()
+	self.call_deferred("reparent", get_tree().root )
 	pass
 
 func is_on_one_way() -> bool:
@@ -54,7 +56,7 @@ func _process(delta: float) -> void:
 
 func _physics_process(delta: float) -> void:
 	velocity.y += gravity * delta * gravity_multiplier
-	velocity.y = clampf(velocity.y,-1000,max_fall_velocity)
+	velocity.y = clampf(velocity.y,-1500,max_fall_velocity)
 	move_and_slide()
 	change_state(current_state.physics_process(delta))
 	pass

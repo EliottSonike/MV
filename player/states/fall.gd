@@ -13,7 +13,6 @@ var buffer_timer : float = 0
 ## Sert à mettre en cache les références stables (le joueur, ses sous-nœuds,
 ## les états voisins...) sans les relire à chaque frame.
 func init() -> void:
-	print("init!",  name)
 	pass
 
 

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://d4bw1myv62b47"]
+
+[ext_resource type="Script" uid="uid://c42eikjsb583f" path="res://00_global/scene_manager/scene_manager.gd" id="1_4wb0k"]
+
+[sub_resource type="Gradient" id="Gradient_4wb0k"]
+offsets = PackedFloat32Array(0.333, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rabhx"]
+gradient = SubResource("Gradient_4wb0k")
+width = 1440
+height = 810
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="SceneManager" type="CanvasLayer" unique_id=179338536]
+process_mode = 3
+script = ExtResource("1_4wb0k")
+
+[node name="Fade" type="Control" parent="." unique_id=959542999]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="Fade" unique_id=302501965]
+modulate = Color(0.16052954, 0.14187366, 0.17117429, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_rabhx")

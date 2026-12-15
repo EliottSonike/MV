@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/items/potions/potions.png" id="1"]
+[ext_resource type="SpriteFrames" path="res://assets/items/potions/vapeur.tres" id="2"]
+
+[node name="Potion" type="Node2D"]
+
+[node name="Fiole" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, -8)
+texture = ExtResource("1")
+hframes = 4
+vframes = 7
+frame = 4
+
+[node name="Vapeur" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, -22)
+sprite_frames = ExtResource("2")
+autoplay = "default"

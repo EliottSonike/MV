@@ -1,0 +1,192 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/01.tscn" id="0_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/02.tscn" id="1_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/03.tscn" id="2_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/04.tscn" id="3_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/05.tscn" id="4_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/06.tscn" id="5_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/07.tscn" id="6_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/08.tscn" id="7_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/09.tscn" id="8_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/10.tscn" id="9_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/11.tscn" id="10_s"]
+[ext_resource type="PackedScene" path="res://levels/00_dungeon/12.tscn" id="11_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/01.tscn" id="12_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/02.tscn" id="13_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/03.tscn" id="14_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/04.tscn" id="15_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/07.tscn" id="16_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/06.tscn" id="17_s"]
+[ext_resource type="PackedScene" path="res://levels/01_water/05.tscn" id="18_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/01.tscn" id="19_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/02.tscn" id="20_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/03.tscn" id="21_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/04.tscn" id="22_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/05.tscn" id="23_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/06.tscn" id="24_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/07.tscn" id="25_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/08.tscn" id="26_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/09.tscn" id="27_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/10.tscn" id="28_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/11.tscn" id="29_s"]
+[ext_resource type="PackedScene" path="res://levels/02_forest/12.tscn" id="30_s"]
+[ext_resource type="PackedScene" path="res://levels/03_towers/tower_1.tscn" id="31_s"]
+[ext_resource type="PackedScene" path="res://levels/03_towers/tower_2.tscn" id="32_s"]
+[ext_resource type="PackedScene" path="res://levels/03_towers/tower_3.tscn" id="33_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/01.tscn" id="34_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/02.tscn" id="35_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/03.tscn" id="36_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/04.tscn" id="37_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/05.tscn" id="38_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/06.tscn" id="39_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/07.tscn" id="40_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/08.tscn" id="41_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/09.tscn" id="42_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/10.tscn" id="43_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/11.tscn" id="44_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/12.tscn" id="45_s"]
+[ext_resource type="PackedScene" path="res://levels/04_hell/13.tscn" id="46_s"]
+
+[node name="World" type="Node2D"]
+
+[node name="dungeon_01" parent="." instance=ExtResource("0_s")]
+position = Vector2(4352, 3600)
+
+[node name="dungeon_02" parent="." instance=ExtResource("1_s")]
+position = Vector2(4896, 3696)
+
+[node name="dungeon_03" parent="." instance=ExtResource("2_s")]
+position = Vector2(4800, 3744)
+
+[node name="dungeon_04" parent="." instance=ExtResource("3_s")]
+position = Vector2(6016, 3696)
+
+[node name="dungeon_05" parent="." instance=ExtResource("4_s")]
+position = Vector2(6640, 3696)
+
+[node name="dungeon_06" parent="." instance=ExtResource("5_s")]
+position = Vector2(6016, 3312)
+
+[node name="dungeon_07" parent="." instance=ExtResource("6_s")]
+position = Vector2(6016, 2960)
+
+[node name="dungeon_08" parent="." instance=ExtResource("7_s")]
+position = Vector2(6608, 2960)
+
+[node name="dungeon_09" parent="." instance=ExtResource("8_s")]
+position = Vector2(5520, 2800)
+
+[node name="dungeon_10" parent="." instance=ExtResource("9_s")]
+position = Vector2(4896, 2896)
+
+[node name="dungeon_11" parent="." instance=ExtResource("10_s")]
+position = Vector2(4192, 3040)
+
+[node name="dungeon_12" parent="." instance=ExtResource("11_s")]
+position = Vector2(3808, 4464)
+
+[node name="water_01" parent="." instance=ExtResource("12_s")]
+position = Vector2(1632, 4496)
+
+[node name="water_02" parent="." instance=ExtResource("13_s")]
+position = Vector2(1600, 4096)
+
+[node name="water_03" parent="." instance=ExtResource("14_s")]
+position = Vector2(2192, 3888)
+
+[node name="water_04" parent="." instance=ExtResource("15_s")]
+position = Vector2(1600, 3728)
+
+[node name="water_07" parent="." instance=ExtResource("16_s")]
+position = Vector2(1968, 2736)
+
+[node name="water_06" parent="." instance=ExtResource("17_s")]
+position = Vector2(3200, 3552)
+
+[node name="water_05" parent="." instance=ExtResource("18_s")]
+position = Vector2(976, 3696)
+
+[node name="forest_01" parent="." instance=ExtResource("19_s")]
+position = Vector2(7296, 3728)
+
+[node name="forest_02" parent="." instance=ExtResource("20_s")]
+position = Vector2(9472, 3504)
+
+[node name="forest_03" parent="." instance=ExtResource("21_s")]
+position = Vector2(9104, 3136)
+
+[node name="forest_04" parent="." instance=ExtResource("22_s")]
+position = Vector2(9728, 2928)
+
+[node name="forest_05" parent="." instance=ExtResource("23_s")]
+position = Vector2(9360, 2576)
+
+[node name="forest_06" parent="." instance=ExtResource("24_s")]
+position = Vector2(9072, 2208)
+
+[node name="forest_07" parent="." instance=ExtResource("25_s")]
+position = Vector2(8464, 2368)
+
+[node name="forest_08" parent="." instance=ExtResource("26_s")]
+position = Vector2(7856, 2608)
+
+[node name="forest_09" parent="." instance=ExtResource("27_s")]
+position = Vector2(6992, 2576)
+
+[node name="forest_10" parent="." instance=ExtResource("28_s")]
+position = Vector2(8144, 2000)
+
+[node name="forest_11" parent="." instance=ExtResource("29_s")]
+position = Vector2(8000, 1632)
+
+[node name="forest_12" parent="." instance=ExtResource("30_s")]
+position = Vector2(8256, 1024)
+
+[node name="towers_tower_1" parent="." instance=ExtResource("31_s")]
+position = Vector2(5648, 1760)
+
+[node name="towers_tower_2" parent="." instance=ExtResource("32_s")]
+position = Vector2(9088, 1024)
+
+[node name="towers_tower_3" parent="." instance=ExtResource("33_s")]
+position = Vector2(3440, 2112)
+
+[node name="hell_01" parent="." instance=ExtResource("34_s")]
+position = Vector2(4336, 6192)
+
+[node name="hell_02" parent="." instance=ExtResource("35_s")]
+position = Vector2(5040, 6416)
+
+[node name="hell_03" parent="." instance=ExtResource("36_s")]
+position = Vector2(5648, 6272)
+
+[node name="hell_04" parent="." instance=ExtResource("37_s")]
+position = Vector2(5856, 6640)
+
+[node name="hell_05" parent="." instance=ExtResource("38_s")]
+position = Vector2(5552, 7008)
+
+[node name="hell_06" parent="." instance=ExtResource("39_s")]
+position = Vector2(4944, 7152)
+
+[node name="hell_07" parent="." instance=ExtResource("40_s")]
+position = Vector2(4768, 7504)
+
+[node name="hell_08" parent="." instance=ExtResource("41_s")]
+position = Vector2(4224, 6960)
+
+[node name="hell_09" parent="." instance=ExtResource("42_s")]
+position = Vector2(3632, 6784)
+
+[node name="hell_10" parent="." instance=ExtResource("43_s")]
+position = Vector2(3712, 6416)
+
+[node name="hell_11" parent="." instance=ExtResource("44_s")]
+position = Vector2(5392, 5408)
+
+[node name="hell_12" parent="." instance=ExtResource("45_s")]
+position = Vector2(9776, 4624)
+
+[node name="hell_13" parent="." instance=ExtResource("46_s")]
+position = Vector2(1696, 5872)

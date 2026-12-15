@@ -2,8 +2,12 @@
 .godot/
 /android/
 
-# Gros binaires (>100 Mo, refusés par GitHub)
-/addons/ziva_agent/
+# Plugin Ziva : ~1.5 Go de binaires (fichiers > 100 Mo refusés par GitHub), reinstallable via l'AssetLib
+addons/ziva_agent/
 
-# Réglages locaux
-.claude/settings.local.json
+# Config locale de Claude Code
+.claude/
+
+# Fichiers temporaires / verrous
+*.tmp
+*~lock~

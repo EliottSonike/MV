@@ -1,0 +1,95 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/items/potions/potions.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="v16"]
+atlas = ExtResource("1")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v17"]
+atlas = ExtResource("1")
+region = Rect2(16, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v18"]
+atlas = ExtResource("1")
+region = Rect2(32, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v19"]
+atlas = ExtResource("1")
+region = Rect2(48, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v20"]
+atlas = ExtResource("1")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v21"]
+atlas = ExtResource("1")
+region = Rect2(16, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v22"]
+atlas = ExtResource("1")
+region = Rect2(32, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v23"]
+atlas = ExtResource("1")
+region = Rect2(48, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v24"]
+atlas = ExtResource("1")
+region = Rect2(0, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v25"]
+atlas = ExtResource("1")
+region = Rect2(16, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v26"]
+atlas = ExtResource("1")
+region = Rect2(32, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="v27"]
+atlas = ExtResource("1")
+region = Rect2(48, 96, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("v16")
+}, {
+"duration": 1.0,
+"texture": SubResource("v17")
+}, {
+"duration": 1.0,
+"texture": SubResource("v18")
+}, {
+"duration": 1.0,
+"texture": SubResource("v19")
+}, {
+"duration": 1.0,
+"texture": SubResource("v20")
+}, {
+"duration": 1.0,
+"texture": SubResource("v21")
+}, {
+"duration": 1.0,
+"texture": SubResource("v22")
+}, {
+"duration": 1.0,
+"texture": SubResource("v23")
+}, {
+"duration": 1.0,
+"texture": SubResource("v24")
+}, {
+"duration": 1.0,
+"texture": SubResource("v25")
+}, {
+"duration": 1.0,
+"texture": SubResource("v26")
+}, {
+"duration": 1.0,
+"texture": SubResource("v27")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]

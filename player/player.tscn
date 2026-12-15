@@ -9,12 +9,12 @@
 [ext_resource type="Texture2D" uid="uid://nks6vkt7tu1o" path="res://player/sprites/wizard1-Sheet.png" id="7_boad6"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_boad6"]
-radius = 3.125
-height = 12.25
+radius = 4.6875
+height = 18.375
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rgyib"]
-radius = 5.0
-height = 14.0
+radius = 7.5
+height = 21.0
 
 [sub_resource type="Animation" id="Animation_boad6"]
 length = 0.001
@@ -110,11 +110,11 @@ _data = {
 &"run": SubResource("Animation_2ieo8")
 }
 
-[node name="Player" type="CharacterBody2D" unique_id=148947363]
-collision_layer = 0
+[node name="Player" type="CharacterBody2D" unique_id=148947363 groups=["Player"]]
+collision_layer = 16
 collision_mask = 3
 floor_constant_speed = true
-floor_snap_length = 1.5
+floor_snap_length = 2.25
 script = ExtResource("1_rkbax")
 
 [node name="States" type="Node" parent="." unique_id=501519395]
@@ -144,9 +144,9 @@ script = ExtResource("6_boad6")
 
 [node name="Label" type="Label" parent="." unique_id=283049298]
 offset_left = -20.0
-offset_top = -45.0
+offset_top = -58.0
 offset_right = 20.0
-offset_bottom = -22.0
+offset_bottom = -35.0
 theme_override_font_sizes/font_size = 12
 text = "Lable"
 
@@ -158,37 +158,41 @@ visible = false
 [node name="Sprite2D2" type="Sprite2D" parent="Debug jump indicator" unique_id=1476962828]
 
 [node name="OneWayPlatRC" type="RayCast2D" parent="." unique_id=153619418]
-position = Vector2(0, -1)
-target_position = Vector2(0, 4)
+position = Vector2(0, -1.5)
+target_position = Vector2(0, 6)
 collision_mask = 2
 
 [node name="OneWayPlatRC2" type="RayCast2D" parent="." unique_id=871415431]
-position = Vector2(0, -1)
-target_position = Vector2(-7, 2)
+position = Vector2(0, -1.5)
+target_position = Vector2(-10.5, 3)
 collision_mask = 2
 
 [node name="OneWayPlatRC3" type="RayCast2D" parent="." unique_id=186698610]
-position = Vector2(0, -1)
-target_position = Vector2(7, 2)
+position = Vector2(0, -1.5)
+target_position = Vector2(10.5, 3)
 collision_mask = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1920718291]
-position = Vector2(0, -13)
+position = Vector2(0, -19.5)
+scale = Vector2(1.5, 1.5)
 texture = ExtResource("7_boad6")
 hframes = 40
 frame = 35
 
 [node name="CollisionCrouch" type="CollisionShape2D" parent="." unique_id=2021677912]
 visible = false
-position = Vector2(0, -3)
+position = Vector2(0, -4.5)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_boad6")
 disabled = true
 
 [node name="CollisionStand" type="CollisionShape2D" parent="." unique_id=911314170]
-position = Vector2(0, -7)
+position = Vector2(0, -10.5)
 shape = SubResource("CapsuleShape2D_rgyib")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=801893583]
 libraries/ = SubResource("AnimationLibrary_ebec5")
 autoplay = &"idle"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1034962460]
+position = Vector2(0, -17)

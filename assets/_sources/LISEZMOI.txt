@@ -1,0 +1,9 @@
+Packs d'origine, non modifiés, gardés pour référence (licences, mockups, versions avant recoloration).
+Le fichier .gdignore fait que Godot ignore ce dossier : il n'apparaît pas dans le FileSystem et n'est pas importé.
+Les versions à utiliser dans le jeu sont dans assets/tilesets/<zone>/.
+
+castle_dark_pantheon/  Castle Tileset — Uğur Akalin        → 00_dungeon (violet), 04_hell (rouge)
+fantasy_forest/        Fantasy Forest — killuakage          → 02_forest (sombre), 04_hell (lave)
+mossy_woods/           Mossy Woods                          → 02_forest (sombre), 04_hell
+grassland/             Multi Platformer Tileset — Shackhal (CC0), plus utilisé
+mockups/               aperçus des versions recolorées

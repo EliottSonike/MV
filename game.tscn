@@ -142,8 +142,5 @@ position = Vector2(-0.4302559, -56.319977)
 scale = Vector2(0.9999995, 0.9999994)
 shape = SubResource("RectangleShape2D_rabhx")
 
-[node name="Player" parent="Sprite2D7/StaticBody2D" unique_id=148947363 instance=ExtResource("1_80nbo")]
-position = Vector2(55.884644, -54.319977)
-rotation = -3.1396697
-scale = Vector2(0.473037, -0.4999999)
-skew = -0.00020182133
+[node name="Player" parent="." unique_id=148947363 instance=ExtResource("1_80nbo")]
+position = Vector2(241, 217)

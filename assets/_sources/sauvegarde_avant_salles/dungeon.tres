@@ -1,0 +1,124 @@
+[gd_resource type="TileSet" format=3 uid="uid://pmnx8fr3oxax"]
+
+[ext_resource type="Texture2D" uid="uid://c5ief1w7saw7a" path="res://assets/tilesets/00_dungeon/castle/walls.png" id="1_fsb61"]
+[ext_resource type="Texture2D" uid="uid://d3it2xb6ugfep" path="res://assets/tilesets/00_dungeon/castle/props.png" id="2_ld02c"]
+[ext_resource type="Texture2D" uid="uid://b4fjeaesagdko" path="res://assets/tilesets/00_dungeon/castle/platforms.png" id="3_8h2hx"]
+[ext_resource type="Texture2D" uid="uid://chdngmgtntl13" path="res://assets/tilesets/00_dungeon/castle/architecture.png" id="4_sm1c0"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qtywf"]
+texture = ExtResource("1_fsb61")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+9:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+0:7/0 = 0
+2:7/0 = 0
+4:7/0 = 0
+2:8/0 = 0
+4:8/0 = 0
+2:9/0 = 0
+4:9/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tryof"]
+texture = ExtResource("2_ld02c")
+0:0/0 = 0
+1:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+5:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+5:5/0 = 0
+5:6/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yvojx"]
+texture = ExtResource("3_8h2hx")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3d1sb"]
+texture = ExtResource("4_sm1c0")
+1:0/0 = 0
+2:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+5:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+0:5/0 = 0
+2:5/0 = 0
+4:5/0 = 0
+0:6/0 = 0
+0:7/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_qtywf")
+sources/1 = SubResource("TileSetAtlasSource_tryof")
+sources/2 = SubResource("TileSetAtlasSource_yvojx")
+sources/3 = SubResource("TileSetAtlasSource_3d1sb")

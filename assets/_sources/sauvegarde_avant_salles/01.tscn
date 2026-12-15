@@ -1,0 +1,9 @@
+[gd_scene format=4 uid="uid://ddxav57nbiy6v"]
+
+[ext_resource type="TileSet" uid="uid://pmnx8fr3oxax" path="res://assets/tilesets/00_dungeon/dungeon.tres" id="1_m45yw"]
+
+[node name="01" type="Node2D" unique_id=54698790]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1860306893]
+tile_map_data = PackedByteArray("AAAGABAAAAAAAAEAAAAHABAAAAABAAEAAAAIABAAAAACAAEAAAAJABAAAAADAAEAAAAKABAAAAABAAEAAAALABAAAAACAAEAAAAMABAAAAADAAEAAAANABAAAAAEAAEAAAA=")
+tile_set = ExtResource("1_m45yw")

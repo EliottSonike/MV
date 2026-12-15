@@ -1,0 +1,1238 @@
+{
+ "00_dungeon/01": {
+  "W": 480,
+  "H": 1088,
+  "tr": [
+   {
+    "name": "to_water_06",
+    "location": 0,
+    "x": 0,
+    "y": 240,
+    "size": 4,
+    "target": "res://levels/01_water/06.tscn",
+    "target_area": "to_dungeon_01"
+   },
+   {
+    "name": "to_dungeon_02",
+    "location": 1,
+    "x": 480,
+    "y": 512,
+    "size": 4,
+    "target": "res://levels/00_dungeon/02.tscn",
+    "target_area": "to_dungeon_01"
+   },
+   {
+    "name": "to_dungeon_12",
+    "location": 0,
+    "x": 0,
+    "y": 1056,
+    "size": 4,
+    "target": "res://levels/00_dungeon/12.tscn",
+    "target_area": "to_dungeon_01"
+   },
+   {
+    "name": "to_dungeon_03",
+    "location": 1,
+    "x": 480,
+    "y": 240,
+    "size": 4,
+    "target": "res://levels/00_dungeon/03.tscn",
+    "target_area": "to_dungeon_01"
+   },
+   {
+    "name": "to_hell_01",
+    "location": 3,
+    "x": 208,
+    "y": 1088,
+    "size": 4,
+    "target": "res://levels/04_hell/01.tscn",
+    "target_area": "to_dungeon_01"
+   }
+  ]
+ },
+ "00_dungeon/02": {
+  "W": 1088,
+  "H": 672,
+  "tr": [
+   {
+    "name": "to_dungeon_03",
+    "location": 0,
+    "x": 0,
+    "y": 224,
+    "size": 4,
+    "target": "res://levels/00_dungeon/03.tscn",
+    "target_area": "to_dungeon_02"
+   },
+   {
+    "name": "to_dungeon_04",
+    "location": 1,
+    "x": 1088,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/04.tscn",
+    "target_area": "to_dungeon_02"
+   },
+   {
+    "name": "to_hell_11",
+    "location": 3,
+    "x": 752,
+    "y": 672,
+    "size": 4,
+    "target": "res://levels/04_hell/11.tscn",
+    "target_area": "to_dungeon_02"
+   },
+   {
+    "name": "to_dungeon_01",
+    "location": 0,
+    "x": 0,
+    "y": 416,
+    "size": 4,
+    "target": "res://levels/00_dungeon/01.tscn",
+    "target_area": "to_dungeon_02"
+   }
+  ]
+ },
+ "00_dungeon/03": {
+  "W": 320,
+  "H": 224,
+  "tr": [
+   {
+    "name": "to_dungeon_02",
+    "location": 1,
+    "x": 320,
+    "y": 176,
+    "size": 4,
+    "target": "res://levels/00_dungeon/02.tscn",
+    "target_area": "to_dungeon_03"
+   },
+   {
+    "name": "to_dungeon_01",
+    "location": 0,
+    "x": 0,
+    "y": 96,
+    "size": 4,
+    "target": "res://levels/00_dungeon/01.tscn",
+    "target_area": "to_dungeon_03"
+   }
+  ]
+ },
+ "00_dungeon/04": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_dungeon_06",
+    "location": 2,
+    "x": 256,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/00_dungeon/06.tscn",
+    "target_area": "to_dungeon_04"
+   },
+   {
+    "name": "to_dungeon_02",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/02.tscn",
+    "target_area": "to_dungeon_04"
+   },
+   {
+    "name": "to_dungeon_05",
+    "location": 1,
+    "x": 576,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/05.tscn",
+    "target_area": "to_dungeon_04"
+   }
+  ]
+ },
+ "00_dungeon/05": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_dungeon_04",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/04.tscn",
+    "target_area": "to_dungeon_05"
+   },
+   {
+    "name": "to_forest_01",
+    "location": 1,
+    "x": 576,
+    "y": 304,
+    "size": 4,
+    "target": "res://levels/02_forest/01.tscn",
+    "target_area": "to_dungeon_05"
+   }
+  ]
+ },
+ "00_dungeon/06": {
+  "W": 576,
+  "H": 384,
+  "tr": [
+   {
+    "name": "to_dungeon_07",
+    "location": 2,
+    "x": 256,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/00_dungeon/07.tscn",
+    "target_area": "to_dungeon_06"
+   },
+   {
+    "name": "to_dungeon_04",
+    "location": 3,
+    "x": 256,
+    "y": 384,
+    "size": 4,
+    "target": "res://levels/00_dungeon/04.tscn",
+    "target_area": "to_dungeon_06"
+   }
+  ]
+ },
+ "00_dungeon/07": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_dungeon_08",
+    "location": 1,
+    "x": 576,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/08.tscn",
+    "target_area": "to_dungeon_07"
+   },
+   {
+    "name": "to_dungeon_06",
+    "location": 3,
+    "x": 256,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/00_dungeon/06.tscn",
+    "target_area": "to_dungeon_07"
+   },
+   {
+    "name": "to_dungeon_09",
+    "location": 0,
+    "x": 0,
+    "y": 160,
+    "size": 4,
+    "target": "res://levels/00_dungeon/09.tscn",
+    "target_area": "to_dungeon_07"
+   }
+  ]
+ },
+ "00_dungeon/08": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_09",
+    "location": 2,
+    "x": 448,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/09.tscn",
+    "target_area": "to_dungeon_08"
+   },
+   {
+    "name": "to_dungeon_07",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/07.tscn",
+    "target_area": "to_dungeon_08"
+   }
+  ]
+ },
+ "00_dungeon/09": {
+  "W": 816,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_towers_tower_1",
+    "location": 2,
+    "x": 256,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/03_towers/tower_1.tscn",
+    "target_area": "to_dungeon_09"
+   },
+   {
+    "name": "to_dungeon_10",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/10.tscn",
+    "target_area": "to_dungeon_09"
+   },
+   {
+    "name": "to_dungeon_07",
+    "location": 1,
+    "x": 816,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/07.tscn",
+    "target_area": "to_dungeon_09"
+   }
+  ]
+ },
+ "00_dungeon/10": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_dungeon_09",
+    "location": 1,
+    "x": 576,
+    "y": 224,
+    "size": 4,
+    "target": "res://levels/00_dungeon/09.tscn",
+    "target_area": "to_dungeon_10"
+   },
+   {
+    "name": "to_dungeon_11",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/00_dungeon/11.tscn",
+    "target_area": "to_dungeon_10"
+   }
+  ]
+ },
+ "00_dungeon/11": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_dungeon_10",
+    "location": 1,
+    "x": 560,
+    "y": 176,
+    "size": 4,
+    "target": "res://levels/00_dungeon/10.tscn",
+    "target_area": "to_dungeon_11"
+   }
+  ]
+ },
+ "00_dungeon/12": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_water_01",
+    "location": 0,
+    "x": 0,
+    "y": 304,
+    "size": 4,
+    "target": "res://levels/01_water/01.tscn",
+    "target_area": "to_dungeon_12"
+   },
+   {
+    "name": "to_dungeon_01",
+    "location": 1,
+    "x": 576,
+    "y": 192,
+    "size": 4,
+    "target": "res://levels/00_dungeon/01.tscn",
+    "target_area": "to_dungeon_12"
+   },
+   {
+    "name": "to_water_06",
+    "location": 2,
+    "x": 96,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/01_water/06.tscn",
+    "target_area": "to_dungeon_12"
+   }
+  ]
+ },
+ "01_water/01": {
+  "W": 2096,
+  "H": 320,
+  "tr": [
+   {
+    "name": "to_water_02",
+    "location": 2,
+    "x": 96,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/01_water/02.tscn",
+    "target_area": "to_water_01"
+   },
+   {
+    "name": "to_dungeon_12",
+    "location": 1,
+    "x": 2096,
+    "y": 272,
+    "size": 4,
+    "target": "res://levels/00_dungeon/12.tscn",
+    "target_area": "to_water_01"
+   },
+   {
+    "name": "to_hell_13",
+    "location": 3,
+    "x": 304,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/04_hell/13.tscn",
+    "target_area": "to_water_01"
+   }
+  ]
+ },
+ "01_water/02": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_water_04",
+    "location": 2,
+    "x": 128,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/01_water/04.tscn",
+    "target_area": "to_water_02"
+   },
+   {
+    "name": "to_water_03",
+    "location": 1,
+    "x": 560,
+    "y": 128,
+    "size": 4,
+    "target": "res://levels/01_water/03.tscn",
+    "target_area": "to_water_02"
+   },
+   {
+    "name": "to_water_01",
+    "location": 3,
+    "x": 128,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/01_water/01.tscn",
+    "target_area": "to_water_02"
+   }
+  ]
+ },
+ "01_water/03": {
+  "W": 576,
+  "H": 384,
+  "tr": [
+   {
+    "name": "to_water_04",
+    "location": 0,
+    "x": 0,
+    "y": 160,
+    "size": 4,
+    "target": "res://levels/01_water/04.tscn",
+    "target_area": "to_water_03"
+   },
+   {
+    "name": "to_water_02",
+    "location": 0,
+    "x": 0,
+    "y": 336,
+    "size": 4,
+    "target": "res://levels/01_water/02.tscn",
+    "target_area": "to_water_03"
+   }
+  ]
+ },
+ "01_water/04": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_water_07",
+    "location": 2,
+    "x": 432,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/01_water/07.tscn",
+    "target_area": "to_water_04"
+   },
+   {
+    "name": "to_water_03",
+    "location": 1,
+    "x": 560,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/01_water/03.tscn",
+    "target_area": "to_water_04"
+   },
+   {
+    "name": "to_water_05",
+    "location": 0,
+    "x": 0,
+    "y": 288,
+    "size": 4,
+    "target": "res://levels/01_water/05.tscn",
+    "target_area": "to_water_04"
+   },
+   {
+    "name": "to_water_02",
+    "location": 3,
+    "x": 128,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/01_water/02.tscn",
+    "target_area": "to_water_04"
+   }
+  ]
+ },
+ "01_water/07": {
+  "W": 1808,
+  "H": 960,
+  "tr": [
+   {
+    "name": "to_towers_tower_3",
+    "location": 2,
+    "x": 1616,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/03_towers/tower_3.tscn",
+    "target_area": "to_water_07"
+   },
+   {
+    "name": "to_water_06",
+    "location": 1,
+    "x": 1808,
+    "y": 912,
+    "size": 4,
+    "target": "res://levels/01_water/06.tscn",
+    "target_area": "to_water_07"
+   },
+   {
+    "name": "to_water_04",
+    "location": 3,
+    "x": 64,
+    "y": 960,
+    "size": 4,
+    "target": "res://levels/01_water/04.tscn",
+    "target_area": "to_water_07"
+   }
+  ]
+ },
+ "01_water/06": {
+  "W": 1024,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_water_07",
+    "location": 0,
+    "x": 0,
+    "y": 96,
+    "size": 4,
+    "target": "res://levels/01_water/07.tscn",
+    "target_area": "to_water_06"
+   },
+   {
+    "name": "to_dungeon_01",
+    "location": 1,
+    "x": 1024,
+    "y": 288,
+    "size": 4,
+    "target": "res://levels/00_dungeon/01.tscn",
+    "target_area": "to_water_06"
+   },
+   {
+    "name": "to_dungeon_12",
+    "location": 3,
+    "x": 704,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/00_dungeon/12.tscn",
+    "target_area": "to_water_06"
+   }
+  ]
+ },
+ "01_water/05": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_water_04",
+    "location": 1,
+    "x": 560,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/01_water/04.tscn",
+    "target_area": "to_water_05"
+   }
+  ]
+ },
+ "02_forest/01": {
+  "W": 2112,
+  "H": 320,
+  "tr": [
+   {
+    "name": "to_forest_07",
+    "location": 2,
+    "x": 1264,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/07.tscn",
+    "target_area": "to_forest_01"
+   },
+   {
+    "name": "to_forest_02",
+    "location": 1,
+    "x": 2112,
+    "y": 96,
+    "size": 4,
+    "target": "res://levels/02_forest/02.tscn",
+    "target_area": "to_forest_01"
+   },
+   {
+    "name": "to_dungeon_05",
+    "location": 0,
+    "x": 0,
+    "y": 272,
+    "size": 4,
+    "target": "res://levels/00_dungeon/05.tscn",
+    "target_area": "to_forest_01"
+   }
+  ]
+ },
+ "02_forest/02": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_03",
+    "location": 2,
+    "x": 80,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/03.tscn",
+    "target_area": "to_forest_02"
+   },
+   {
+    "name": "to_forest_01",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/02_forest/01.tscn",
+    "target_area": "to_forest_02"
+   }
+  ]
+ },
+ "02_forest/03": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_04",
+    "location": 1,
+    "x": 576,
+    "y": 112,
+    "size": 4,
+    "target": "res://levels/02_forest/04.tscn",
+    "target_area": "to_forest_03"
+   },
+   {
+    "name": "to_forest_02",
+    "location": 3,
+    "x": 448,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/02_forest/02.tscn",
+    "target_area": "to_forest_03"
+   }
+  ]
+ },
+ "02_forest/04": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_05",
+    "location": 2,
+    "x": 64,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/05.tscn",
+    "target_area": "to_forest_04"
+   },
+   {
+    "name": "to_forest_03",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/02_forest/03.tscn",
+    "target_area": "to_forest_04"
+   },
+   {
+    "name": "to_hell_12",
+    "location": 3,
+    "x": 432,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/04_hell/12.tscn",
+    "target_area": "to_forest_04"
+   }
+  ]
+ },
+ "02_forest/05": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_06",
+    "location": 2,
+    "x": 112,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/06.tscn",
+    "target_area": "to_forest_05"
+   },
+   {
+    "name": "to_forest_04",
+    "location": 3,
+    "x": 432,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/02_forest/04.tscn",
+    "target_area": "to_forest_05"
+   }
+  ]
+ },
+ "02_forest/06": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_07",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/02_forest/07.tscn",
+    "target_area": "to_forest_06"
+   },
+   {
+    "name": "to_forest_05",
+    "location": 3,
+    "x": 400,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/02_forest/05.tscn",
+    "target_area": "to_forest_06"
+   },
+   {
+    "name": "to_towers_tower_2",
+    "location": 2,
+    "x": 160,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/03_towers/tower_2.tscn",
+    "target_area": "to_forest_06"
+   }
+  ]
+ },
+ "02_forest/07": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_10",
+    "location": 2,
+    "x": 80,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/10.tscn",
+    "target_area": "to_forest_07"
+   },
+   {
+    "name": "to_forest_06",
+    "location": 1,
+    "x": 560,
+    "y": 160,
+    "size": 4,
+    "target": "res://levels/02_forest/06.tscn",
+    "target_area": "to_forest_07"
+   },
+   {
+    "name": "to_forest_08",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/02_forest/08.tscn",
+    "target_area": "to_forest_07"
+   },
+   {
+    "name": "to_forest_01",
+    "location": 3,
+    "x": 96,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/02_forest/01.tscn",
+    "target_area": "to_forest_07"
+   }
+  ]
+ },
+ "02_forest/08": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_07",
+    "location": 1,
+    "x": 560,
+    "y": 80,
+    "size": 4,
+    "target": "res://levels/02_forest/07.tscn",
+    "target_area": "to_forest_08"
+   },
+   {
+    "name": "to_forest_09",
+    "location": 0,
+    "x": 0,
+    "y": 288,
+    "size": 4,
+    "target": "res://levels/02_forest/09.tscn",
+    "target_area": "to_forest_08"
+   }
+  ]
+ },
+ "02_forest/09": {
+  "W": 800,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_08",
+    "location": 1,
+    "x": 800,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/02_forest/08.tscn",
+    "target_area": "to_forest_09"
+   },
+   {
+    "name": "to_dungeon_08",
+    "location": 3,
+    "x": 64,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/00_dungeon/08.tscn",
+    "target_area": "to_forest_09"
+   }
+  ]
+ },
+ "02_forest/10": {
+  "W": 560,
+  "H": 352,
+  "tr": [
+   {
+    "name": "to_forest_11",
+    "location": 2,
+    "x": 96,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/11.tscn",
+    "target_area": "to_forest_10"
+   },
+   {
+    "name": "to_forest_07",
+    "location": 3,
+    "x": 400,
+    "y": 352,
+    "size": 4,
+    "target": "res://levels/02_forest/07.tscn",
+    "target_area": "to_forest_10"
+   }
+  ]
+ },
+ "02_forest/11": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_12",
+    "location": 2,
+    "x": 400,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/12.tscn",
+    "target_area": "to_forest_11"
+   },
+   {
+    "name": "to_forest_10",
+    "location": 3,
+    "x": 240,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/02_forest/10.tscn",
+    "target_area": "to_forest_11"
+   }
+  ]
+ },
+ "02_forest/12": {
+  "W": 352,
+  "H": 608,
+  "tr": [
+   {
+    "name": "to_forest_11",
+    "location": 3,
+    "x": 144,
+    "y": 608,
+    "size": 4,
+    "target": "res://levels/02_forest/11.tscn",
+    "target_area": "to_forest_12"
+   }
+  ]
+ },
+ "03_towers/tower_1": {
+  "W": 336,
+  "H": 624,
+  "tr": [
+   {
+    "name": "to_dungeon_09",
+    "location": 3,
+    "x": 128,
+    "y": 624,
+    "size": 4,
+    "target": "res://levels/00_dungeon/09.tscn",
+    "target_area": "to_towers_tower_1"
+   }
+  ]
+ },
+ "03_towers/tower_2": {
+  "W": 336,
+  "H": 1248,
+  "tr": [
+   {
+    "name": "to_forest_06",
+    "location": 3,
+    "x": 144,
+    "y": 1248,
+    "size": 4,
+    "target": "res://levels/02_forest/06.tscn",
+    "target_area": "to_towers_tower_2"
+   }
+  ]
+ },
+ "03_towers/tower_3": {
+  "W": 336,
+  "H": 640,
+  "tr": [
+   {
+    "name": "to_water_07",
+    "location": 3,
+    "x": 144,
+    "y": 640,
+    "size": 4,
+    "target": "res://levels/01_water/07.tscn",
+    "target_area": "to_towers_tower_3"
+   }
+  ]
+ },
+ "04_hell/01": {
+  "W": 560,
+  "H": 608,
+  "tr": [
+   {
+    "name": "to_dungeon_01",
+    "location": 2,
+    "x": 224,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/00_dungeon/01.tscn",
+    "target_area": "to_hell_01"
+   },
+   {
+    "name": "to_hell_10",
+    "location": 0,
+    "x": 0,
+    "y": 544,
+    "size": 4,
+    "target": "res://levels/04_hell/10.tscn",
+    "target_area": "to_hell_01"
+   },
+   {
+    "name": "to_hell_02",
+    "location": 1,
+    "x": 560,
+    "y": 544,
+    "size": 4,
+    "target": "res://levels/04_hell/02.tscn",
+    "target_area": "to_hell_01"
+   }
+  ]
+ },
+ "04_hell/02": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_03",
+    "location": 1,
+    "x": 576,
+    "y": 176,
+    "size": 4,
+    "target": "res://levels/04_hell/03.tscn",
+    "target_area": "to_hell_02"
+   },
+   {
+    "name": "to_hell_01",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/04_hell/01.tscn",
+    "target_area": "to_hell_02"
+   }
+  ]
+ },
+ "04_hell/03": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_02",
+    "location": 0,
+    "x": 0,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/04_hell/02.tscn",
+    "target_area": "to_hell_03"
+   },
+   {
+    "name": "to_hell_04",
+    "location": 3,
+    "x": 416,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/04_hell/04.tscn",
+    "target_area": "to_hell_03"
+   }
+  ]
+ },
+ "04_hell/04": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_03",
+    "location": 2,
+    "x": 208,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/04_hell/03.tscn",
+    "target_area": "to_hell_04"
+   },
+   {
+    "name": "to_hell_05",
+    "location": 3,
+    "x": 96,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/04_hell/05.tscn",
+    "target_area": "to_hell_04"
+   }
+  ]
+ },
+ "04_hell/05": {
+  "W": 560,
+  "H": 352,
+  "tr": [
+   {
+    "name": "to_hell_04",
+    "location": 2,
+    "x": 400,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/04_hell/04.tscn",
+    "target_area": "to_hell_05"
+   },
+   {
+    "name": "to_hell_06",
+    "location": 0,
+    "x": 0,
+    "y": 304,
+    "size": 4,
+    "target": "res://levels/04_hell/06.tscn",
+    "target_area": "to_hell_05"
+   }
+  ]
+ },
+ "04_hell/06": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_08",
+    "location": 0,
+    "x": 0,
+    "y": 128,
+    "size": 4,
+    "target": "res://levels/04_hell/08.tscn",
+    "target_area": "to_hell_06"
+   },
+   {
+    "name": "to_hell_05",
+    "location": 1,
+    "x": 560,
+    "y": 160,
+    "size": 4,
+    "target": "res://levels/04_hell/05.tscn",
+    "target_area": "to_hell_06"
+   },
+   {
+    "name": "to_hell_07",
+    "location": 3,
+    "x": 256,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/04_hell/07.tscn",
+    "target_area": "to_hell_06"
+   }
+  ]
+ },
+ "04_hell/07": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_06",
+    "location": 2,
+    "x": 432,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/04_hell/06.tscn",
+    "target_area": "to_hell_07"
+   }
+  ]
+ },
+ "04_hell/08": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_09",
+    "location": 0,
+    "x": 0,
+    "y": 144,
+    "size": 4,
+    "target": "res://levels/04_hell/09.tscn",
+    "target_area": "to_hell_08"
+   },
+   {
+    "name": "to_hell_06",
+    "location": 1,
+    "x": 576,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/04_hell/06.tscn",
+    "target_area": "to_hell_08"
+   }
+  ]
+ },
+ "04_hell/09": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_10",
+    "location": 2,
+    "x": 240,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/04_hell/10.tscn",
+    "target_area": "to_hell_09"
+   },
+   {
+    "name": "to_hell_08",
+    "location": 1,
+    "x": 560,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/04_hell/08.tscn",
+    "target_area": "to_hell_09"
+   }
+  ]
+ },
+ "04_hell/10": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_hell_01",
+    "location": 1,
+    "x": 560,
+    "y": 320,
+    "size": 4,
+    "target": "res://levels/04_hell/01.tscn",
+    "target_area": "to_hell_10"
+   },
+   {
+    "name": "to_hell_09",
+    "location": 3,
+    "x": 160,
+    "y": 368,
+    "size": 4,
+    "target": "res://levels/04_hell/09.tscn",
+    "target_area": "to_hell_10"
+   }
+  ]
+ },
+ "04_hell/11": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_dungeon_02",
+    "location": 2,
+    "x": 256,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/00_dungeon/02.tscn",
+    "target_area": "to_hell_11"
+   }
+  ]
+ },
+ "04_hell/12": {
+  "W": 576,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_forest_04",
+    "location": 2,
+    "x": 384,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/02_forest/04.tscn",
+    "target_area": "to_hell_12"
+   }
+  ]
+ },
+ "04_hell/13": {
+  "W": 560,
+  "H": 368,
+  "tr": [
+   {
+    "name": "to_water_01",
+    "location": 2,
+    "x": 240,
+    "y": 0,
+    "size": 4,
+    "target": "res://levels/01_water/01.tscn",
+    "target_area": "to_hell_13"
+   }
+  ]
+ }
+}

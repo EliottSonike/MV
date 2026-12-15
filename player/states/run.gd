@@ -6,7 +6,6 @@ class_name PlayerStateRun extends PlayerState
 ## Sert à mettre en cache les références stables (le joueur, ses sous-nœuds,
 ## les états voisins...) sans les relire à chaque frame.
 func init() -> void:
-	print("init!",  name)
 	pass
 
 
@@ -15,7 +14,6 @@ func init() -> void:
 ## et lancer l'animation correspondante, ex. animationsprite.play("run").
 func enter() -> void:
 	player.animation_player.play("run")
-	print("enter",  name)
 	pass
 	
 	
@@ -23,7 +21,6 @@ func enter() -> void:
 ## de l'état suivant. À utiliser pour arrêter les animations, relâcher les
 ## flags de l'état sortant, remettre la vélocité à zéro, etc.
 func exit() -> void:
-	print("exit",  name)
 	pass
 	
 ## Appelée à chaque événement d'entrée non consommé par le joueur.

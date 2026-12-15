@@ -7,7 +7,6 @@ class_name PlayerStateCrouch extends PlayerState
 ## Sert à mettre en cache les références stables (le joueur, ses sous-nœuds,
 ## les états voisins...) sans les relire à chaque frame.
 func init() -> void:
-	print("init!",  name)
 	pass
 
 
@@ -18,7 +17,6 @@ func enter() -> void:
 	player.animation_player.play("crouch")
 	player.collision_stand.disabled = true
 	player.collision_crouch.disabled = false
-	print("enter",  name)
 	pass
 	
 	
@@ -39,7 +37,7 @@ func exit() -> void:
 func handle_input( _event : InputEvent ) -> PlayerState :
 	if _event.is_action_pressed("jump") :
 		if player.is_on_one_way() == true  :
-			player.position.y += 4
+			player.position.y += 6
 			return fall
 		return jump
 	return next_state
